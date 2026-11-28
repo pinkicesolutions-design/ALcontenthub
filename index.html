@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Optional per-deployment defaults (white-label). Safe to delete. -->
+  <script src="hub.config.js" onerror="window.HUB_CONFIG = window.HUB_CONFIG || {}"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brandmark"><span class="logo" id="logo">C</span><div><div class="brand-name" id="brandName">Content Hub</div>
+      <select id="brandSwitch" class="brand-switch" aria-label="Switch brand"></select></div></div>
+    <div class="sync" id="syncStatus" role="status"></div>
+    <div class="top-actions">
+      <button class="btn ghost" id="refreshBtn" title="Reload from source">↻ Refresh</button>
+      <button class="btn primary" id="newReqBtn">+ New request</button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs" role="tablist">
+    <button data-tab="review" class="active">Review</button>
+    <button data-tab="library">Library</button>
+    <button data-tab="requests">Requests</button>
+    <button data-tab="activity">Activity</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+  <main id="main"></main>
+  <div class="bulkbar" id="bulkbar" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-label="Item details"></aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <dialog id="modal"></dialog>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
